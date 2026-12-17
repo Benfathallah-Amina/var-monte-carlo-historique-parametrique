@@ -1,0 +1,7 @@
+,Rendement annualisé (%),Volatilité annualisée (%),Skewness,Kurtosis en excès,Pire jour (%),Meilleur jour (%)
+SIM_TECH,12.91,28.92,-0.49,9.15,-19.53,10.48
+SIM_BANQUE,2.17,22.84,-0.28,3.4,-9.25,6.99
+SIM_ENERGIE,7.86,30.03,-1.18,25.42,-29.35,15.35
+SIM_SANTE,4.84,17.55,0.18,3.39,-5.76,7.51
+SIM_INDUSTRIE,3.08,19.27,-0.16,7.05,-11.59,10.14
+PORTEFEUILLE,7.02,19.25,-0.57,10.44,-13.91,8.46

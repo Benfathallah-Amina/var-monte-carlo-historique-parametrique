@@ -1,0 +1,9 @@
+Méthode,Niveau,jours_testés,exceptions_attendues,exceptions_observées,taux_observé_%,Kupiec_p,Christoffersen_ind_p,Cond_coverage_p,exceptions_250j,zone_Bâle_250j,pire_250j,zone_Bâle_pire_250j
+Historique,95%,2107,105.4,107,5.08,0.8693,0.0251,0.0804,16,n/a,22,n/a
+Historique,99%,2107,21.1,33,1.57,0.0158,0.108,0.015,4,vert,10,rouge
+Paramétrique,95%,2107,105.4,89,4.22,0.0935,0.0445,0.0326,12,n/a,20,n/a
+Paramétrique,99%,2107,21.1,36,1.71,0.003,0.1516,0.0044,4,vert,12,rouge
+Monte Carlo (normale),95%,2107,105.4,88,4.18,0.0746,0.0392,0.0244,12,n/a,20,n/a
+Monte Carlo (normale),99%,2107,21.1,35,1.66,0.0053,0.136,0.0068,4,vert,12,rouge
+Monte Carlo (Student),95%,2107,105.4,96,4.56,0.343,0.1002,0.1652,13,n/a,20,n/a
+Monte Carlo (Student),99%,2107,21.1,21,1.0,0.9878,0.2049,0.4477,1,vert,9,jaune
